@@ -1,0 +1,61 @@
+Sr. No | Nature of Constraint | Remarks
+
+Load Conduction Days Time
+
+1. Theory - 2 hr/week
+   1 hr
+   2 consecutive lectures can be given
+
+2. Lab - 2 hr/week
+   2 hr
+   2 consecutive Labs can be given
+
+3. Tutorial - 1 hr/week
+   1 hr
+   2 consecutive Tutorials can be given
+
+4. 1 Hr Gap should be given after four consecutive Load
+
+5. SY MDM will be conducted in offline mode and will be conducted by the department Faculty.
+   MDM code will be from other department. (For SY only)
+
+6. 5 days per/week load should be given.
+
+7. For HOD and Deans, load should be given from 10.00 a.m. to 3.00 p.m.
+
+8. HOD and Deans will be kept free after 1.00 p.m on Wednesday.
+
+9. Faculty TT should not exceed more than 8.00 hrs every day.
+
+10. The entire load from the approved load distribution sheet should be reflected in the Timetable.
+
+11. College will run from 8.00 am to 6.00 pm, Monday to Saturday:
+    Morning - 8.00 am to 2.00 pm
+    Evening - 12 noon to 6.00 pm
+
+12. Ensure that Students come to college at least 4-5 days.
+
+13. Room allocation (infrastructure) has been decided by management and informed to respective heads.
+    Ensure that you fit the TT in the given rooms, ensuring minimum 70 - 75 % room occupancy.
+
+14. Faculty who work on Saturday will be given holiday on Monday.
+
+Vishwakarma Institute of Technology
+Issue 01 : Rev No. 00 : Dt. 01/08/22
+
+15. For TY, keep Saturday free, for any Industry related courses.
+
+16. All audit courses will be conducted on Saturday.
+
+17. Team B will be allotted labs and tutorials as second faculty, in version 1 of TT itself.
+    If possible, allot load to Team B as shadow faculty to regular faculty.
+
+18. The above-mentioned norm does not apply to departments that have only TY and B.Tech on campus.
+    (e.g., EnTC on Bibwewadi campus, CS on Kondhwa campus)
+
+19. Kindly ensure that if the Faculty is in excess, load reduction will be done for junior faculty.
+
+20. FY load entry in TT for department-taught subjects should also be completed.
+
+21. Once the department TT is completed, kindly submit FF954, the load allocation form,
+    duly signed by yourself and HOD, a hard copy to the institute TT coordinator.

@@ -1,0 +1,44 @@
+Sr.No.,Name,Campus,Theory Subjects,theory load,Lab Subject,Lab Load,Tut Subjects,Tut Load,other load,Other laod in Hrs,total load
+1,Prof. Dr. Sandip Shinde,B,CIS-4,4.0,CIS-2,2.0,CIS-2,2.0,DT-2,2.0,10.0
+2,Prof. Dr. Manik Dhore,B,,,,,,,,,0.0
+3,Prof. Karthick S,B,,,,,,,,,0.0
+4,Prof. Dr. Mandar Karyakarte,B,,,,,,,,,0.0
+5,Prof. Dr. Ganesh Bhutkar,B,"HCI-2, SMD-2",4.0,SMD-8,8.0,SMD-3,3.0,"DT-1,",1.0,16.0
+6,Prof. Dr. Kirti Wanjale,B,"Micro-2, DA(FY)-2",4.0,DA(FY)-8,8.0,Micro-3,3.0,DT-1,1.0,16.0
+7,Prof. Dr. Deepak Mane,B,,,,,,,,,0.0
+8,Prof. Dr. Geeta Navale,B,"OS-2, SE-2",4.0,"OS-4, SE-8",12.0,,,"DT-1,RAD-1",2.0,18.0
+9,Prof. Dr. Vinod Kimbahune,B,"DA(FY)-2,SRM-1",3.0,DA(FY)-14,14.0,,,DT-1,1.0,18.0
+10,Dr. Pushkar Joglekar,B,"DAA-2, TOC-2",4.0,"DAA-6, SAD-2",8.0,DAA-3,3.0,"DT-2, RAD-1",3.0,18.0
+11,Dr. Radhika Kulkarni,B,"AI-2, DS-2",4.0,AI-4,4.0,AI-1,1.0,DT-1,1.0,10.0
+12,Dr. Aarti Agarkar,B,"DAA-2, TOC-2",4.0,"DAA-6, SAD-4",10.0,DAA-3,3.0,DT-1,1.0,18.0
+13,Dr. Snehal Rathi,B,"DS2-2, SMD-2",4.0,"DS2-6, SMD-4",10.0,SMD-3,3.0,"DT-1,",1.0,18.0
+14,Dr. Kaushalya Thopate,B,IOT-6,6.0,,,IOT-10,10.0,"DT-1, FCTC-1",2.0,18.0
+15,Dr. Sachin Jadhav,B,PFE-3,3.0,PFE-14,14.0,,,DT-1,1.0,18.0
+16,Dr. Sangita Lade,B,"OS-4, HPC-2",6.0,OS-12,12.0,,,"DT-1,RAD-1",2.0,20.0
+17,Saraswati Patil,B,OS-4,4.0,OS-14,14.0,,,"DT-1,RAD-1",2.0,20.0
+18,Dr. Vidula Meshram,B,SE-4,4.0,SE-14,14.0,,,"DT-1,RAD-1",2.0,20.0
+19,Dr. Vishal Meshram,B,,,,,,,,,
+20,Amol Bhilare,B,DS2-4,4.0,DS2-2,2.0,,,,,6.0
+21,Dr. Ranjitsingh Suryavanshi,B,SE-4,4.0,MAD-14,14.0,,,"DT-1,RAD-1",2.0,20.0
+22,Dr. Rakhi Bharadwaj,B,DS2-4,4.0,DS2-12,12.0,,,"DT-1,RAD-1",2.0,18.0
+23,Dr. Sonali Antad,B,Microco-4,4.0,"DS2-8,",8.0,Microco-6,6.0,"DT-1,RAD-1",2.0,20.0
+24,Dr. Shweta Tiwaskar,B,TOC-4,4.0,"SAD-8, CD-4",12.0,CD-2,2.0,"DT-1,RAD-1",2.0,20.0
+25,Dr. Vidya Gaikwad,B,OS-4,4.0,OS-14,14.0,,,"DT-1,RAD-1",2.0,20.0
+26,Dr. Madhuri Karnik,B,SE-4,4.0,SE-14,14.0,,,"DT-1,RAD-1",2.0,20.0
+27,Dr. Disha Wankhede,B,SE-4,4.0,SE-14,14.0,,,"DT-1,RAD-1",2.0,20.0
+28,Dr. Shailaja Uke,B,OS-4,4.0,OS-14,14.0,,,"DT-1,RAD-1",2.0,20.0
+29,Dr. Smita Bhagwat,B,"OS-2, IOT-4",6.0,OS-4,4.0,"IOT-6, SWAYAM-2",8.0,"DT-1,RAD-1",2.0,20.0
+30,Dhiraj Jadhav,B,"DS-2, GD-2",4.0,"MAD-16, GD-2",18.0,,,"DT-1,",1.0,23.0
+31,Dr. Sheetal Phatangare,B,CD-4,4.0,CD-10,10.0,CD-5,5.0,DT-1,1.0,20.0
+32,Anand Magar,B,WT-4,4.0,WT-10,10.0,WT-5,5.0,DT-1,1.0,20.0
+33,Dr. Rashmi Kale,B,"SE-2, PFE-2",4.0,"SE-6, PFE-8",14.0,,,"DT-1, RAD-1",2.0,20.0
+34,Pranali Chavan,B,TOC-6,6.0,"SAD-8, CD-2",10.0,"LINKEDIN-1, SWAYAM-",2.0,"DT-1,RAD-1",2.0,20.0
+35,Rahul Dagade,B,TOC-6,6.0,SAD-10,10.0,LINKEDIN-1,1.0,"DT-1 , RAD-1, FCTC-1",3.0,20.0
+36,Dr. Aarti Deshpande,B,"TOC-6,",6.0,"SAD-8, CD-4",12.0,,,"DT-1,RAD-1",2.0,20.0
+37,Vikas Maral,B,DS2-4,4.0,DS2-14,14.0,,,"DT-1, RAD-1(FY)",2.0,20.0
+38,Dr. Dattatray Takale,B,DS2-4,4.0,"DS2-8, WT-4",12.0,WT-2,2.0,"DT-1,RAD-1(FY)",2.0,20.0
+39,Piyush Gawali,B,DS2-4,4.0,DS2-14,14.0,,,"DT-1,RAD-1(FY)",2.0,20.0
+40,Gopal Deshmukh,B,SE-4,4.0,"SE-12, DA(FY)-",14.0,,,"DT-1, FCTC-1",2.0,20.0
+41,Nagaraju Bogiri,B,"DS2-2,SRM-2",4.0,DS2-14,14.0,,,"DT-1, , RAD-1(FY)",2.0,20.0
+42,Dr. Supriya Telsang,B,"IOT-6,SRM-1",7.0,,,IOT-11,11.0,"DT-1,RAD-1(FY)",2.0,20.0
+43,Manisha More,B,OS-4,4.0,"OS-12, DS-2",14.0,,,"DT-1,RAD-1(FY)",2.0,20.0

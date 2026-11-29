@@ -1,0 +1,31 @@
+Day,Time,Subject,Type,Faculty
+
+Monday,10:00-11:00,Project Work,Project,
+Monday,11:00-12:00,Project Work,Project,
+Monday,12:00-13:00,IP-MPM,Theory,MPM
+Monday,13:00-14:00,IP-MPM,Theory,MPM
+Monday,14:00-15:00,Project Work,Project,
+Monday,15:00-16:00,Project Work,Project,
+Monday,16:00-17:00,Project Work,Project,
+Monday,17:00-18:00,Project Work,Project,
+
+Tuesday,10:00-11:00,HCI-LAB,Theory,LAB
+Tuesday,11:00-12:00,HCI-LAB,Theory,LAB
+Tuesday,13:00-14:00,Project Work,Project,
+Tuesday,14:00-15:00,Project Work,Project,
+Tuesday,16:00-17:00,Project Work,Project,
+Tuesday,17:00-18:00,Project Work,Project,
+
+Thursday,10:00-11:00,Project Work,Project,
+Thursday,11:00-12:00,Project Work,Project,
+Thursday,13:00-14:00,Project Work,Project,
+Thursday,14:00-15:00,Project Work,Project,
+Thursday,16:00-17:00,Project Work,Project,
+Thursday,17:00-18:00,Project Work,Project,
+
+Friday,10:00-11:00,Project Work,Project,
+Friday,11:00-12:00,Project Work,Project,
+Friday,13:00-14:00,Project Work,Project,
+Friday,14:00-15:00,Project Work,Project,
+Friday,16:00-17:00,PC-VKK,Theory,VKK
+Friday,17:00-18:00,PC-VKK,Theory,VKK,
